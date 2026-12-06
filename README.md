@@ -4,7 +4,7 @@ English · [Português](#português)
 
 Portfolio Manager at Arco Educação. I turn product use into habit.
 
-I run portfolio management for Nave a Vela, a brand at Arco Educação. I look after its whole set of products and services: I find out what's working, spot the pains nobody has tackled yet and decide where to invest first. Priorities follow business impact, read through school retention, renewal and churn.
+I run portfolio management for Nave a Vela, the technology education brand at Arco Educação. I look after its whole set of products and services: I find out what's working, spot the pains nobody has tackled yet and decide where to invest first. Priorities follow business impact, read through school retention, renewal and churn.
 
 Before Arco, at Edify Education, I built Teacher's Rewards and was Product Manager for EdifyCert and Edify Play. I came to product from editorial work, where I spent ten years running digital and print projects.
 
@@ -35,7 +35,7 @@ Skills I wrote for Claude, ChatGPT and other LLMs. Each one follows a step-by-st
 
 Portfolio Manager na Arco Educação. Transformo o uso de produto em hábito.
 
-Faço a gestão de portfólio do Nave a Vela, marca da Arco Educação. Cuido do conjunto de produtos e serviços: entendo o que está funcionando, encontro as dores que ainda ninguém atacou e decido onde investir primeiro. As prioridades seguem o impacto no negócio, lido em retenção de escolas, renovação e churn.
+Faço a gestão de portfólio do Nave a Vela, a marca de educação tecnológica da Arco Educação. Cuido do conjunto de produtos e serviços: entendo o que está funcionando, encontro as dores que ainda ninguém atacou e decido onde investir primeiro. As prioridades seguem o impacto no negócio, lido em retenção de escolas, renovação e churn.
 
 Antes da Arco, na Edify Education, criei o Teacher's Rewards e fui Product Manager do EdifyCert e do Edify Play. Cheguei a produto vindo do editorial, onde passei dez anos conduzindo projetos digitais e impressos.
 
