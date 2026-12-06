@@ -1,4 +1,4 @@
-# Rafael Caldeira-Maia
+<img src="assets/banner.svg" alt="Rafael Caldeira-Maia. Portfolio Manager at Arco Educação. I turn product use into habit." width="100%">
 
 Portfolio Manager at Arco Educação. I turn product use into habit.
 
@@ -7,6 +7,8 @@ I run portfolio management for Nave a Vela, the technology education brand at Ar
 Before Arco, at Edify Education, I built Teacher's Rewards and was Product Manager for EdifyCert and Edify Play. I came to product from editorial work, where I spent ten years running digital and print projects.
 
 ### How I work
+
+<img src="assets/cards-en.svg" alt="I listen first. I prototype fast. I measure who comes back." width="100%">
 
 - I listen first. I talk to the people who use the product and read the usage data before anything gets built.
 - I prototype fast. I build working prototypes with AI and put them in front of users before the first sprint. The skills below and my portfolio site were built the same way.
@@ -25,7 +27,7 @@ Skills I wrote for Claude, ChatGPT and other LLMs. Each one follows a step-by-st
 | [ui-design-rules](https://github.com/caldeira-maia/ui-design-rules) | Audits and builds UI with exact fixes ranked by severity. |
 | [ux-laws-audit](https://github.com/caldeira-maia/ux-laws-audit) | Checks a design against the 30 Laws of UX and returns a scorecard per law. |
 
-[LinkedIn](https://www.linkedin.com/in/rafael-santos-silva0/)
+<a href="https://www.linkedin.com/in/rafael-santos-silva0/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;<a href="mailto:rafael.caldeiramaia@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>
 
 ---
 
@@ -36,6 +38,8 @@ Faço a gestão de portfólio do Nave a Vela, a marca de educação tecnológica
 Antes da Arco, na Edify Education, criei o Teacher's Rewards e fui Product Manager do EdifyCert e do Edify Play. Cheguei a produto vindo do editorial, onde passei dez anos conduzindo projetos digitais e impressos.
 
 ### Como eu trabalho
+
+<img src="assets/cards-pt.svg" alt="Escuto antes. Prototipo rápido. Meço quem volta." width="100%">
 
 - Escuto antes. Converso com quem usa o produto e leio o dado de uso antes de construir qualquer coisa.
 - Prototipo rápido. Construo protótipos funcionais com IA e coloco na mão do usuário antes da primeira sprint. As skills listadas acima e o site do meu portfólio foram feitos assim.
