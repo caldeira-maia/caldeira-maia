@@ -27,7 +27,7 @@ Skills I wrote for Claude, ChatGPT and other LLMs. Each one follows a step-by-st
 | [ui-design-rules](https://github.com/caldeira-maia/ui-design-rules) | Audits and builds UI with exact fixes ranked by severity. |
 | [ux-laws-audit](https://github.com/caldeira-maia/ux-laws-audit) | Checks a design against the 30 Laws of UX and returns a scorecard per law. |
 
-<a href="https://www.linkedin.com/in/rafael-santos-silva0/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;<a href="mailto:rafael.caldeiramaia@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>&nbsp;<a href="https://rafaelcaldeira.gumroad.com"><img src="assets/btn-gumroad.svg" alt="Gumroad" height="44"></a>
+<a href="https://caldeiramaia.com"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>&nbsp;<a href="https://www.linkedin.com/in/rafael-santos-silva0/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;<a href="mailto:rafael.caldeiramaia@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>&nbsp;<a href="https://rafaelcaldeira.gumroad.com"><img src="assets/btn-gumroad.svg" alt="Gumroad" height="44"></a>
 
 ---
 
