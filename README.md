@@ -20,12 +20,12 @@ Skills I wrote for Claude, ChatGPT and other LLMs. Each one follows a step-by-st
 
 | Skill | What it does |
 | --- | --- |
-| [product-doc-writer](https://github.com/caldeira-maia/product-doc-writer) | Writes PRDs, briefs, action plans and executive summaries after a short co-author interview. |
-| [data-analysis](https://github.com/caldeira-maia/data-analysis) | Explains why a metric moved, with denominators declared first and segments read separately. |
-| [presentation-maker](https://github.com/caldeira-maia/presentation-maker) | Turns a report or a topic into a visual deck that ends in an action plan. |
-| [portfolio-builder](https://github.com/caldeira-maia/portfolio-builder) | Writes case studies and audits a portfolio with a scorecard. |
-| [ui-design-rules](https://github.com/caldeira-maia/ui-design-rules) | Audits and builds UI with exact fixes ranked by severity. |
-| [ux-laws-audit](https://github.com/caldeira-maia/ux-laws-audit) | Checks a design against the 30 Laws of UX and returns a scorecard per law. |
+| [product-doc-writer](https://rafaelcaldeira.gumroad.com/l/prd-writer-ai-skill) | Writes PRDs, briefs, action plans and executive summaries after a short co-author interview. |
+| [data-analysis](https://rafaelcaldeira.gumroad.com/l/metrics-analysis-ai-skill) | Explains why a metric moved, with denominators declared first and segments read separately. |
+| [presentation-maker](https://rafaelcaldeira.gumroad.com/l/slide-deck-ai-skill) | Turns a report or a topic into a visual deck that ends in an action plan. |
+| [portfolio-builder](https://rafaelcaldeira.gumroad.com/l/portfolio-case-study-ai-skill) | Writes case studies and audits a portfolio with a scorecard. |
+| [ui-design-rules](https://rafaelcaldeira.gumroad.com/l/ui-design-review-ai-skill) | Audits and builds UI with exact fixes ranked by severity. |
+| [ux-laws-audit](https://rafaelcaldeira.gumroad.com/l/laws-of-ux-audit-ai-skill) | Checks a design against the 30 Laws of UX and returns a scorecard per law. |
 
 <a href="https://caldeiramaia.com"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>&nbsp;<a href="https://www.linkedin.com/in/rafael-santos-silva0/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;<a href="mailto:rafael@caldeiramaia.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>&nbsp;<a href="https://rafaelcaldeira.gumroad.com"><img src="assets/btn-gumroad.svg" alt="Gumroad" height="44"></a>
 
